@@ -1,0 +1,49 @@
+# 忽略所有操作系统生成的无关文件
+.DS_Store
+Thumbs.db
+
+# 忽略仿真临时文件和日志
+*.log
+*.vcd
+*.svf
+*.db
+*.out
+*.fsdb
+*.wlf
+
+# 忽略编译工具产生的中间或输出文件夹
+work/
+simv*
+csrc/
+*.jou
+*.pb
+*.tcl
+
+# 忽略Vivado/Quartus等EDA工具生成的隐藏文件和工程设置
+*.cache/
+*.Xil/
+*.Xilinx/
+*.runs/
+*.ip_user_files/
+*.sim/
+*.tmp/
+*.hw/
+*.webtalk/
+*.restore.log
+*.project
+*.settings/
+*.sdk/
+*.qsys*
+
+# 忽略自定义输出
+output/
+build/
+*.elf
+*.bin
+*.mem
+
+# 其它常用忽略
+*.swp
+*.swo
+*~
+*.bak
